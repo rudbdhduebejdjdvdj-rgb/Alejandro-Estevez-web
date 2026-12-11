@@ -21,3 +21,26 @@
 .button:hover{box-shadow:0 12px 30px rgba(0,0,0,.13)}
 @media(max-width:850px){.feature-main .feature-art{height:340px}.feature:not(.feature-main) .feature-art{height:270px}}
 @media(max-width:520px){.feature-main .feature-art,.feature:not(.feature-main) .feature-art{height:270px}.hero-photo{object-position:58% center}.hero-shade{background:linear-gradient(90deg,rgba(16,30,23,.84),rgba(16,30,23,.4)),linear-gradient(0deg,rgba(16,30,23,.48),transparent 60%)}}
+
+.nav a[aria-current="page"]{color:var(--forest);font-weight:700}
+.page-hero{padding:105px 9vw 115px;background:var(--forest);color:var(--cream)}
+.page-hero .eyebrow{font-size:9px;letter-spacing:.2em;color:#bdc6b7}
+.page-hero h1{font-size:clamp(48px,7vw,88px);line-height:1.04;max-width:900px;margin:35px 0 22px}
+.page-hero h1 em{color:#c6c7a6}
+.page-hero>p:last-child{max-width:510px;font-size:14px;line-height:1.8;color:#d4d8ce}
+.home-preview{background:#e8e5da}
+.preview-links{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:45px}
+.preview-links a{display:flex;flex-direction:column;gap:12px}
+.preview-links img{width:100%;height:330px;object-fit:cover;filter:saturate(.82)}
+.preview-links span{font-size:9px;letter-spacing:.17em;color:#778071}
+.preview-links b{font-family:var(--serif);font-size:25px;font-weight:400}
+.map-frame{height:430px;overflow:hidden;background:#d8d8d0}
+.map-frame iframe{width:100%;height:100%;border:0;filter:saturate(.92)}
+.contact-page{background:#e8e5da}
+.contact-card{max-width:700px;margin:0 auto;padding:60px;background:var(--forest);color:var(--cream);text-align:center}
+.contact-card h2{font-size:clamp(38px,5vw,58px);line-height:1.1;margin:35px 0}
+.contact-card h2 em{color:#c6c7a6}
+.contact-card .contact-number{margin:24px 0}
+.contact-card p{font-size:12px;line-height:1.9;color:#c3cabe;margin-top:30px}
+@media(max-width:850px){.page-hero{padding:85px 7vw}.preview-links img{height:260px}.map-frame{height:350px}.contact-card{padding:45px 25px}}
+@media(max-width:520px){.preview-links{grid-template-columns:1fr}.preview-links img{height:250px}.map-frame{height:300px}.page-hero h1{font-size:48px}}
