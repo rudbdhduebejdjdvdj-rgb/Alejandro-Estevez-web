@@ -28,3 +28,10 @@ Las ilustraciones actuales son dibujos CSS originales, no fotografías ni repres
 
 ## Fotografías de esta maqueta
 Se han integrado imágenes que aparecen identificadas como Rincón del Duque / antiguo Molino El Salobre en la galería pública de Tripadvisor. Son provisionales y se muestran con intención de maqueta. La propiedad debe confirmar los derechos de uso o facilitar fotografías propias antes de emplear esta web comercialmente.
+
+
+## Estructura multipágina
+- `index.html`: portada e introducción.
+- `casa.html`: estancias y servicios.
+- `entorno.html`: lugares cercanos y mapa satelital de Google Maps.
+- `contacto.html`: teléfono y dirección.
